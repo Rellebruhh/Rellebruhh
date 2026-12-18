@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 36" width="100%" role="img" aria-label="Hylian Triforce Section Divider">
+  <defs>
+    <linearGradient id="divLeft" gradientUnits="userSpaceOnUse" x1="30" y1="0" x2="412" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#38bdf8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#f5c542" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="divRight" gradientUnits="userSpaceOnUse" x1="488" y1="0" x2="870" y2="0">
+      <stop offset="0%" stop-color="#f5c542" stop-opacity="1"/>
+      <stop offset="30%" stop-color="#38bdf8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .crest-glow { animation: crestPulse 3.5s ease-in-out infinite; transform-origin: 450px 18px; }
+    @keyframes crestPulse { 0%, 100% { opacity: 0.85; transform: scale(0.97); } 50% { opacity: 1; transform: scale(1.04); } }
+  </style>
+  <rect x="30" y="17" width="382" height="2" rx="1" fill="url(#divLeft)"/>
+  <rect x="488" y="17" width="382" height="2" rx="1" fill="url(#divRight)"/>
+  <polygon points="412,18 420,13 428,18 420,23" fill="#38bdf8" opacity="0.9"/>
+  <polygon points="472,18 480,13 488,18 480,23" fill="#38bdf8" opacity="0.9"/>
+  <g class="crest-glow">
+    <polygon points="450,5 443,17 457,17" fill="#fef08a"/>
+    <polygon points="443,17 436,29 450,29" fill="#eab308"/>
+    <polygon points="457,17 450,29 464,29" fill="#facc15"/>
+  </g>
+</svg>

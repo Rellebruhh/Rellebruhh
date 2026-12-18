@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 292" width="100%" role="img" aria-label="Purah Pad Contribution Tracker">
+  <defs>
+    <linearGradient id="padBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="50%" stop-color="#0d1729"/>
+      <stop offset="100%" stop-color="#070b14"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f1b31"/>
+      <stop offset="100%" stop-color="#080f1d"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .hud-title { font-family: 'Cinzel', Georgia, serif; font-size: 14.5px; font-weight: 700; letter-spacing: 1px; fill: #38bdf8; }
+    .sync-txt { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; fill: #94a3b8; }
+    .card-hdr { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; font-weight: 700; letter-spacing: 1px; fill: #f5c542; }
+    .big-num { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 24px; font-weight: 800; fill: #fef08a; }
+    .stat-lbl { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 12px; fill: #94a3b8; }
+    .stat-val { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12.5px; font-weight: 700; fill: #f8fafc; }
+    .bar-lbl { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; fill: #94a3b8; }
+    .bar-val { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; font-weight: 700; fill: #e2e8f0; }
+    .heart-beat { animation: pulseHeart 1.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .stamina-outer { stroke-dasharray: 226.2; stroke-dashoffset: 67.4; animation: sweepOuter 1.0s ease-out; }
+    .stamina-inner { stroke-dasharray: 166.5; stroke-dashoffset: 133.2; animation: sweepInner 1.2s ease-out; }
+    @keyframes pulseHeart { 0%, 100% { transform: scale(1); } 45% { transform: scale(1.18); } }
+    @keyframes sweepOuter { from { stroke-dashoffset: 226.2; } to { stroke-dashoffset: 67.4; } }
+    @keyframes sweepInner { from { stroke-dashoffset: 166.5; } to { stroke-dashoffset: 133.2; } }
+  </style>
+
+  <!-- Outer Slate Frame -->
+  <rect x="2" y="2" width="896" height="288" rx="14" fill="url(#padBg)" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="26" y="33" class="hud-title">&#10070; PURAH PAD TRACKER</text>
+  <text x="874" y="33" text-anchor="end" class="sync-txt">Updated: 2026-12-18 UTC</text>
+  <line x1="24" y1="44" x2="876" y2="44" stroke="#1e293b" stroke-width="1.2"/>
+
+  <!-- CARD 1: VITALITY & RUPEES -->
+  <rect x="24" y="54" width="272" height="220" rx="10" fill="url(#cardGrad)" stroke="#1e3a5f" stroke-width="1.2"/>
+  <text x="40" y="76" class="card-hdr">VITALITY &amp; RUPEES</text>
+  <path d="M 68.0,108.5 C 58.0,101.5 58.0,94.5 63.5,94.5 C 66.5,94.5 68.0,97.0 68.0,98.0 C 68.0,97.0 69.5,94.5 72.5,94.5 C 78.0,94.5 78.0,101.5 68.0,108.5 Z" fill="#f43f5e" stroke="#fb7185" stroke-width="1.3"/><path d="M 114.0,108.5 C 104.0,101.5 104.0,94.5 109.5,94.5 C 112.5,94.5 114.0,97.0 114.0,98.0 C 114.0,97.0 115.5,94.5 118.5,94.5 C 124.0,94.5 124.0,101.5 114.0,108.5 Z" fill="#f43f5e" stroke="#fb7185" stroke-width="1.3"/><path d="M 160.0,108.5 C 150.0,101.5 150.0,94.5 155.5,94.5 C 158.5,94.5 160.0,97.0 160.0,98.0 C 160.0,97.0 161.5,94.5 164.5,94.5 C 170.0,94.5 170.0,101.5 160.0,108.5 Z" fill="#f43f5e" stroke="#fb7185" stroke-width="1.3"/><path d="M 206.0,108.5 C 196.0,101.5 196.0,94.5 201.5,94.5 C 204.5,94.5 206.0,97.0 206.0,98.0 C 206.0,97.0 207.5,94.5 210.5,94.5 C 216.0,94.5 216.0,101.5 206.0,108.5 Z" fill="#f43f5e" stroke="#fb7185" stroke-width="1.3"/><path d="M 252.0,108.5 C 242.0,101.5 242.0,94.5 247.5,94.5 C 250.5,94.5 252.0,97.0 252.0,98.0 C 252.0,97.0 253.5,94.5 256.5,94.5 C 262.0,94.5 262.0,101.5 252.0,108.5 Z" fill="#f43f5e" stroke="#fb7185" stroke-width="1.3"/><path d="M 68.0,132.5 C 58.0,125.5 58.0,118.5 63.5,118.5 C 66.5,118.5 68.0,121.0 68.0,122.0 C 68.0,121.0 69.5,118.5 72.5,118.5 C 78.0,118.5 78.0,125.5 68.0,132.5 Z" fill="#f43f5e" stroke="#fb7185" stroke-width="1.3"/><path d="M 114.0,132.5 C 104.0,125.5 104.0,118.5 109.5,118.5 C 112.5,118.5 114.0,121.0 114.0,122.0 C 114.0,121.0 115.5,118.5 118.5,118.5 C 124.0,118.5 124.0,125.5 114.0,132.5 Z" fill="#f43f5e" stroke="#fb7185" stroke-width="1.3"/><path d="M 160.0,132.5 C 150.0,125.5 150.0,118.5 155.5,118.5 C 158.5,118.5 160.0,121.0 160.0,122.0 C 160.0,121.0 161.5,118.5 164.5,118.5 C 170.0,118.5 170.0,125.5 160.0,132.5 Z" fill="#f43f5e" stroke="#fb7185" stroke-width="1.3"/><path d="M 206.0,132.5 C 196.0,125.5 196.0,118.5 201.5,118.5 C 204.5,118.5 206.0,121.0 206.0,122.0 C 206.0,121.0 207.5,118.5 210.5,118.5 C 216.0,118.5 216.0,125.5 206.0,132.5 Z" fill="#f43f5e" stroke="#fb7185" stroke-width="1.3" class="heart-beat"/><path d="M 252.0,132.5 C 242.0,125.5 242.0,118.5 247.5,118.5 C 250.5,118.5 252.0,121.0 252.0,122.0 C 252.0,121.0 253.5,118.5 256.5,118.5 C 262.0,118.5 262.0,125.5 252.0,132.5 Z" fill="#0f172a" stroke="#334155" stroke-width="1.3"/>
+
+  <!-- Faceted Gold Rupee Icon + Total -->
+  <g transform="translate(50, 149)">
+    <polygon points="0,-12 8.5,-4.5 8.5,6.5 0,14 -8.5,6.5 -8.5,-4.5" fill="#eab308" stroke="#fef08a" stroke-width="1.1"/>
+    <polygon points="0,-6.5 3.8,-1.8 3.8,3.8 0,8.2 -3.8,3.8 -3.8,-1.8" fill="#fef08a" fill-opacity="0.7"/>
+  </g>
+  <text x="72" y="156" class="big-num">351</text>
+  <text x="127" y="154" class="stat-lbl">RUPEES</text>
+
+  <line x1="40" y1="174" x2="280" y2="174" stroke="#1e293b" stroke-width="1"/>
+  <text x="40" y="195" class="stat-lbl">Longest Streak</text>
+  <text x="280" y="195" text-anchor="end" class="stat-val">5 days</text>
+  <text x="40" y="217" class="stat-lbl">Current Streak</text>
+  <text x="280" y="217" text-anchor="end" class="stat-val">0 days</text>
+  <text x="40" y="239" class="stat-lbl">Peak Day</text>
+  <text x="280" y="239" text-anchor="end" class="stat-val">74 (Nov 01)</text>
+  <text x="40" y="261" class="stat-lbl">Active Days</text>
+  <text x="280" y="261" text-anchor="end" class="stat-val">24 days</text>
+
+  <!-- CARD 2: ACTIVITY BREAKDOWN -->
+  <rect x="314" y="54" width="272" height="220" rx="10" fill="url(#cardGrad)" stroke="#1e3a5f" stroke-width="1.2"/>
+  <text x="330" y="76" class="card-hdr">ACTIVITY BREAKDOWN</text>
+
+  <!-- Zonai Stamina Wheel -->
+  <g transform="translate(450, 125)">
+    <circle cx="0" cy="0" r="36.0" fill="none" stroke="#1e293b" stroke-width="6.5"/>
+    <circle cx="0" cy="0" r="36.0" fill="none" stroke="#22c55e" stroke-width="6.5" stroke-linecap="round" transform="rotate(-90)" class="stamina-outer"/>
+    <circle cx="0" cy="0" r="26.5" fill="none" stroke="#1e293b" stroke-width="5"/>
+    <circle cx="0" cy="0" r="26.5" fill="none" stroke="#38bdf8" stroke-width="5" stroke-linecap="round" transform="rotate(-90)" class="stamina-inner"/>
+    <!-- Center Mini Triforce -->
+    <polygon points="0,-12 -6.5,-0.5 6.5,-0.5" fill="#facc15"/>
+    <polygon points="-6.5,-0.5 -13,11 0,11" fill="#eab308"/>
+    <polygon points="6.5,-0.5 0,11 13,11" fill="#fef08a"/>
+  </g>
+
+  <line x1="330" y1="174" x2="570" y2="174" stroke="#1e293b" stroke-width="1"/>
+  <text x="330" y="195" class="stat-lbl">&#9650; Commits</text>
+  <text x="570" y="195" text-anchor="end" class="stat-val" style="fill:#fb7185;">97</text>
+  <text x="330" y="217" class="stat-lbl">&#9650; PRs &amp; Reviews</text>
+  <text x="570" y="217" text-anchor="end" class="stat-val" style="fill:#38bdf8;">23</text>
+  <text x="330" y="239" class="stat-lbl">&#9650; Private</text>
+  <text x="570" y="239" text-anchor="end" class="stat-val" style="fill:#4ade80;">226</text>
+  <text x="330" y="261" class="stat-lbl">&#9670; Public Repos</text>
+  <text x="570" y="261" text-anchor="end" class="stat-val" style="fill:#f5c542;">5</text>
+
+  <!-- CARD 3: 12-MONTH ACTIVITY -->
+  <rect x="604" y="54" width="272" height="220" rx="10" fill="url(#cardGrad)" stroke="#1e3a5f" stroke-width="1.2"/>
+  <text x="620" y="76" class="card-hdr">12-MONTH ACTIVITY</text>
+  <line x1="618" y1="236" x2="862" y2="236" stroke="#334155" stroke-width="1.2"/>
+  <rect x="622.0" y="226.0" width="13.0" height="10.0" rx="2.5" fill="#38bdf8" fill-opacity="0.9"><animate attributeName="y" from="236.0" to="226.0" dur="0.45s" begin="0s" fill="freeze"/><animate attributeName="height" from="0" to="10.0" dur="0.45s" begin="0s" fill="freeze"/></rect><text x="628.5" y="220.0" text-anchor="middle" class="bar-val">2</text><text x="628.5" y="252.0" text-anchor="middle" class="bar-lbl">J</text><rect x="642.0" y="232.0" width="13.0" height="4.0" rx="2.5" fill="#38bdf8" fill-opacity="0.9"><animate attributeName="y" from="236.0" to="232.0" dur="0.50s" begin="0s" fill="freeze"/><animate attributeName="height" from="0" to="4.0" dur="0.50s" begin="0s" fill="freeze"/></rect><text x="648.5" y="252.0" text-anchor="middle" class="bar-lbl">F</text><rect x="662.0" y="232.0" width="13.0" height="4.0" rx="2.5" fill="#38bdf8" fill-opacity="0.9"><animate attributeName="y" from="236.0" to="232.0" dur="0.55s" begin="0s" fill="freeze"/><animate attributeName="height" from="0" to="4.0" dur="0.55s" begin="0s" fill="freeze"/></rect><text x="668.5" y="252.0" text-anchor="middle" class="bar-lbl">M</text><rect x="682.0" y="232.0" width="13.0" height="4.0" rx="2.5" fill="#38bdf8" fill-opacity="0.9"><animate attributeName="y" from="236.0" to="232.0" dur="0.60s" begin="0s" fill="freeze"/><animate attributeName="height" from="0" to="4.0" dur="0.60s" begin="0s" fill="freeze"/></rect><text x="688.5" y="252.0" text-anchor="middle" class="bar-lbl">A</text><rect x="702.0" y="232.0" width="13.0" height="4.0" rx="2.5" fill="#38bdf8" fill-opacity="0.9"><animate attributeName="y" from="236.0" to="232.0" dur="0.65s" begin="0s" fill="freeze"/><animate attributeName="height" from="0" to="4.0" dur="0.65s" begin="0s" fill="freeze"/></rect><text x="708.5" y="252.0" text-anchor="middle" class="bar-lbl">M</text><rect x="722.0" y="214.5" width="13.0" height="21.5" rx="2.5" fill="#38bdf8" fill-opacity="0.9"><animate attributeName="y" from="236.0" to="214.5" dur="0.70s" begin="0s" fill="freeze"/><animate attributeName="height" from="0" to="21.5" dur="0.70s" begin="0s" fill="freeze"/></rect><text x="728.5" y="208.5" text-anchor="middle" class="bar-val">34</text><text x="728.5" y="252.0" text-anchor="middle" class="bar-lbl">J</text><rect x="742.0" y="226.0" width="13.0" height="10.0" rx="2.5" fill="#38bdf8" fill-opacity="0.9"><animate attributeName="y" from="236.0" to="226.0" dur="0.75s" begin="0s" fill="freeze"/><animate attributeName="height" from="0" to="10.0" dur="0.75s" begin="0s" fill="freeze"/></rect><text x="748.5" y="220.0" text-anchor="middle" class="bar-val">4</text><text x="748.5" y="252.0" text-anchor="middle" class="bar-lbl">J</text><rect x="762.0" y="226.0" width="13.0" height="10.0" rx="2.5" fill="#38bdf8" fill-opacity="0.9"><animate attributeName="y" from="236.0" to="226.0" dur="0.80s" begin="0s" fill="freeze"/><animate attributeName="height" from="0" to="10.0" dur="0.80s" begin="0s" fill="freeze"/></rect><text x="768.5" y="220.0" text-anchor="middle" class="bar-val">3</text><text x="768.5" y="252.0" text-anchor="middle" class="bar-lbl">A</text><rect x="782.0" y="226.0" width="13.0" height="10.0" rx="2.5" fill="#38bdf8" fill-opacity="0.9"><animate attributeName="y" from="236.0" to="226.0" dur="0.85s" begin="0s" fill="freeze"/><animate attributeName="height" from="0" to="10.0" dur="0.85s" begin="0s" fill="freeze"/></rect><text x="788.5" y="220.0" text-anchor="middle" class="bar-val">1</text><text x="788.5" y="252.0" text-anchor="middle" class="bar-lbl">S</text><rect x="802.0" y="126.0" width="13.0" height="110.0" rx="2.5" fill="#facc15" fill-opacity="0.9"><animate attributeName="y" from="236.0" to="126.0" dur="0.90s" begin="0s" fill="freeze"/><animate attributeName="height" from="0" to="110.0" dur="0.90s" begin="0s" fill="freeze"/></rect><text x="808.5" y="120.0" text-anchor="middle" class="bar-val">174</text><text x="808.5" y="252.0" text-anchor="middle" class="bar-lbl">O</text><rect x="822.0" y="151.9" width="13.0" height="84.1" rx="2.5" fill="#38bdf8" fill-opacity="0.9"><animate attributeName="y" from="236.0" to="151.9" dur="0.95s" begin="0s" fill="freeze"/><animate attributeName="height" from="0" to="84.1" dur="0.95s" begin="0s" fill="freeze"/></rect><text x="828.5" y="145.9" text-anchor="middle" class="bar-val">133</text><text x="828.5" y="252.0" text-anchor="middle" class="bar-lbl">N</text><rect x="842.0" y="232.0" width="13.0" height="4.0" rx="2.5" fill="#38bdf8" fill-opacity="0.9"><animate attributeName="y" from="236.0" to="232.0" dur="1.00s" begin="0s" fill="freeze"/><animate attributeName="height" from="0" to="4.0" dur="1.00s" begin="0s" fill="freeze"/></rect><text x="848.5" y="252.0" text-anchor="middle" class="bar-lbl">D</text>
+</svg>

@@ -10,7 +10,7 @@
 
 ## 📜 About
 
-- ⚔️ **Role:** AI/ML Researcher & MLOps Engineer
+- ⚔️ **Role:** AI/ML Researcher & Systems Engineer
 - 😄 **Pronouns:** He/Him
 - 📕 **Education:** University of the Philippines Diliman — **BS Physics**
 - 🤖 **Experience:** Former Intern at **NYHA Robotics** *(AI & Automation)*

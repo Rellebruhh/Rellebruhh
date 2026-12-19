@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/zelda-hero.svg" alt="Jonrelle Gabrinao — AI/ML Researcher & MLOps Engineer" width="100%" />
+  <img src="./assets/zelda-hero.svg" alt="Jonrelle Gabrinao — AI/ML Researcher & Systems Engineer" width="100%" />
 </div>
 
 <br />

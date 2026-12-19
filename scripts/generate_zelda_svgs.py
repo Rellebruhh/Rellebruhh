@@ -13,6 +13,7 @@ import json
 import math
 import os
 import subprocess
+import sys
 import urllib.request
 import xml.etree.ElementTree as ET
 from collections import defaultdict
@@ -368,7 +369,7 @@ def build_hero_svg(username: str) -> str:
   <text x="798" y="51" text-anchor="middle" class="handle-txt">@{esc(username)}</text>
 
   <text x="248" y="94" class="hero-name">JONRELLE GABRINAO</text>
-  <text x="248" y="128" class="role-title">AI/ML Researcher &amp; MLOps Engineer</text>
+  <text x="248" y="128" class="role-title">AI/ML Researcher &amp; Systems Engineer</text>
 
   <!-- Subtle Divider Accent -->
   <line x1="248" y1="146" x2="860" y2="146" stroke="#1e293b" stroke-width="1.2"/>
@@ -843,16 +844,25 @@ def build_divider_svg() -> str:
 
 
 def main() -> None:
+    regenerate_static = "--all" in sys.argv[1:]
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     user = fetch_github_data(USERNAME)
     metrics = compute_metrics(user)
 
+    # Always refresh dynamic data SVGs
     outputs = {
-        ASSETS_DIR / "zelda-hero.svg": build_hero_svg(metrics["login"]),
         ASSETS_DIR / "zelda-3d-contrib.svg": build_3d_contrib_svg(user, metrics),
         ASSETS_DIR / "zelda-tracker.svg": build_tracker_svg(metrics),
-        ASSETS_DIR / "zelda-divider.svg": build_divider_svg(),
     }
+
+    # Preserve manual edits to static SVGs unless missing or --all is passed
+    hero_path = ASSETS_DIR / "zelda-hero.svg"
+    if regenerate_static or not hero_path.exists():
+        outputs[hero_path] = build_hero_svg(metrics["login"])
+
+    divider_path = ASSETS_DIR / "zelda-divider.svg"
+    if regenerate_static or not divider_path.exists():
+        outputs[divider_path] = build_divider_svg()
 
     for path, content in outputs.items():
         path.write_text(content, encoding="utf-8")
@@ -860,7 +870,7 @@ def main() -> None:
         ET.parse(path)
 
     print(
-        f"Generated 4 Zelda SVGs for @{metrics['login']}: "
+        f"Generated {len(outputs)} Zelda SVG(s) for @{metrics['login']}: "
         f"{metrics['total_contributions']} contributions across {metrics['weeks_count']} weeks "
         f"(active_days={metrics['active_days']}, peak={metrics['peak_count']} on {metrics['peak_date']}, "
         f"longest_streak={metrics['longest_streak']}d, current_streak={metrics['current_streak']}d)."

@@ -68,7 +68,7 @@
 | :--- | :--- | :--- | :--- |
 | **[EyeDriveSafe](https://github.com/Rellebruhh/EyeDriveSafe-Transfer-Learning-Facial-Behavioral-Analysis-for-Driver-Drowsiness-)** | `MobileNetV2` • `Arduino Uno Q` • `IoT` | Real-time edge AI driver drowsiness detection | [![Stars](https://img.shields.io/github/stars/Rellebruhh/EyeDriveSafe-Transfer-Learning-Facial-Behavioral-Analysis-for-Driver-Drowsiness-?style=flat-square&labelColor=0d1117&color=eab308)](https://github.com/Rellebruhh/EyeDriveSafe-Transfer-Learning-Facial-Behavioral-Analysis-for-Driver-Drowsiness-) |
 | **[SureCure](https://github.com/Rellebruhh/SureCure)** | `Python` • `Kotlin` • `Jupyter` | Applied ML model training & diagnostics pipeline | [![Stars](https://img.shields.io/github/stars/Rellebruhh/SureCure?style=flat-square&labelColor=0d1117&color=eab308)](https://github.com/Rellebruhh/SureCure) |
-| **[backend-assignment-1](https://github.com/Rellebruhh/backend-assignment-1)** | `Python` • `FastAPI` | Backend AI engineering API endpoint | [![Stars](https://img.shields.io/github/stars/Rellebruhh/backend-assignment-1?style=flat-square&labelColor=0d1117&color=eab308)](https://github.com/Rellebruhh/backend-assignment-1) |
+| **[ServerAnythingYouWant](https://github.com/Rellebruhh/ServerAnythingYouWant)** | `Rust` • `Shell` | App to easily set-up Linux/Android as working home servers  | [![Stars](https://img.shields.io/github/stars/Rellebruhh/ServerAnythingYouWant?style=flat-square&labelColor=0d1117&color=eab308)](https://github.com/Rellebruhh/ServerAnythingYouWant) |
 
 ### 👉 GOATED AI Workspace
 

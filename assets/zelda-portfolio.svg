@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 112" width="100%" role="img" aria-label="Enter Jonrelle Gabrinao's Personal Portfolio at keepitrelle.vercel.app">
+  <defs>
+    <linearGradient id="wpBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="52%" stop-color="#0d1729"/>
+      <stop offset="100%" stop-color="#080d18"/>
+    </linearGradient>
+    <radialGradient id="eyeAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#facc15" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wpGoldBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#854d0e"/>
+      <stop offset="22%" stop-color="#facc15"/>
+      <stop offset="50%" stop-color="#fef08a"/>
+      <stop offset="78%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#854d0e"/>
+    </linearGradient>
+    <linearGradient id="wpCyanTrace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.78"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.78"/>
+    </linearGradient>
+    <linearGradient id="ctaFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1d36"/>
+      <stop offset="100%" stop-color="#102744"/>
+    </linearGradient>
+    <linearGradient id="ctaStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#f5c542"/>
+    </linearGradient>
+    <pattern id="wpGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.5"/>
+    </pattern>
+  </defs>
+  <style>
+    .wp-eyebrow { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 2px; fill: #38bdf8; }
+    .wp-title { font-family: 'Cinzel', Georgia, 'Times New Roman', serif; font-size: 22px; font-weight: 700; letter-spacing: 2.2px; fill: #fef3c7; }
+    .wp-sub { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 12.5px; fill: #94a3b8; }
+    .wp-url { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; font-weight: 600; fill: #f5c542; }
+    .wp-cta-txt { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px; font-weight: 700; letter-spacing: 1.4px; fill: #fef3c7; }
+    .wp-trace { stroke-dasharray: 16 10; animation: wpDash 18s linear infinite; }
+    .wp-aura { animation: wpBreath 4s ease-in-out infinite; transform-origin: 68px 56px; }
+    .wp-cta-glow { animation: ctaPulse 3.6s ease-in-out infinite; transform-origin: 765px 56px; }
+    .wp-spore { animation: wpFloat 5.6s ease-in-out infinite; opacity: 0; }
+    @keyframes wpDash { to { stroke-dashoffset: -260; } }
+    @keyframes wpBreath { 0%, 100% { opacity: 0.72; transform: scale(0.95); } 50% { opacity: 1; transform: scale(1.06); } }
+    @keyframes ctaPulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.85; } }
+    @keyframes wpFloat {
+      0% { transform: translateY(0px); opacity: 0; }
+      25% { opacity: 0.8; }
+      75% { opacity: 0.55; }
+      100% { transform: translateY(-34px); opacity: 0; }
+    }
+  </style>
+
+  <!-- Base Frame -->
+  <rect x="2" y="2" width="896" height="108" rx="14" fill="url(#wpBg)"/>
+  <rect x="2" y="2" width="896" height="108" rx="14" fill="url(#wpGrid)"/>
+
+  <!-- Outer Gold & Inner Animated Sheikah Cyan Border -->
+  <rect x="6" y="6" width="888" height="100" rx="11" fill="none" stroke="url(#wpGoldBorder)" stroke-width="1.8"/>
+  <rect x="12" y="12" width="876" height="88" rx="8" fill="none" stroke="url(#wpCyanTrace)" stroke-width="1.1" class="wp-trace"/>
+
+  <!-- Hylian Corner Filigree -->
+  <polygon points="15,25 15,15 25,15" fill="#f5c542" opacity="0.85"/>
+  <polygon points="885,25 885,15 875,15" fill="#f5c542" opacity="0.85"/>
+  <polygon points="15,87 15,97 25,97" fill="#f5c542" opacity="0.85"/>
+  <polygon points="885,87 885,97 875,97" fill="#f5c542" opacity="0.85"/>
+
+  <!-- Floating Silent Princess Spores -->
+  <circle cx="42" cy="88" r="1.6" fill="#38bdf8" class="wp-spore" style="animation-delay:0.2s;animation-duration:5.2s;"/>
+  <circle cx="102" cy="84" r="1.8" fill="#fde047" class="wp-spore" style="animation-delay:1.5s;animation-duration:6.0s;"/>
+  <circle cx="628" cy="86" r="1.5" fill="#38bdf8" class="wp-spore" style="animation-delay:0.9s;animation-duration:5.8s;"/>
+  <circle cx="858" cy="82" r="1.6" fill="#fde047" class="wp-spore" style="animation-delay:2.1s;animation-duration:5.4s;"/>
+
+  <!-- Left Sheikah Waypoint Emblem -->
+  <circle cx="68" cy="56" r="44" fill="url(#eyeAura)" class="wp-aura"/>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="0 68 56" to="-360 68 56" dur="44s" repeatCount="indefinite"/>
+    <circle cx="68" cy="56" r="34" fill="none" stroke="#38bdf8" stroke-width="1.1" stroke-dasharray="5 5" opacity="0.7"/>
+    <circle cx="68" cy="56" r="27.5" fill="none" stroke="#d4af37" stroke-width="0.95" stroke-dasharray="2 7" opacity="0.75"/>
+    <line x1="68" y1="19" x2="68" y2="24" stroke="#f5c542" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="68" y1="88" x2="68" y2="93" stroke="#f5c542" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="31" y1="56" x2="36" y2="56" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="100" y1="56" x2="105" y2="56" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Sheikah Eye Crest -->
+  <g transform="translate(68, 55)">
+    <line x1="0" y1="-10.5" x2="0" y2="-16.5" stroke="#38bdf8" stroke-width="1.7" stroke-linecap="round"/>
+    <line x1="-8.5" y1="-8" x2="-12" y2="-13.5" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="8.5" y1="-8" x2="12" y2="-13.5" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M -18,0 Q 0,-12.5 18,0 Q 0,12.5 -18,0 Z" fill="#071525" stroke="#38bdf8" stroke-width="1.7" stroke-linejoin="round"/>
+    <circle cx="0" cy="0" r="6" fill="#eab308" stroke="#fef08a" stroke-width="1"/>
+    <circle cx="0" cy="0" r="2.6" fill="#070b14"/>
+    <circle cx="1.3" cy="-1.3" r="0.95" fill="#fef9c3"/>
+    <path d="M 0,11.5 L 2.4,17.2 A 2.4,2.4 0 1,1 -2.4,17.2 Z" fill="#38bdf8"/>
+  </g>
+
+  <!-- Center Portfolio Metadata -->
+  <text x="128" y="36" class="wp-eyebrow">&#9672; SHEIKAH WAYPOINT &#160;&#8226;&#160; PERSONAL PORTFOLIO</text>
+  <text x="128" y="63" class="wp-title">KEEPITRELLE</text>
+  <line x1="128" y1="71" x2="622" y2="71" stroke="#1e293b" stroke-width="1.1"/>
+  <line x1="128" y1="71" x2="278" y2="71" stroke="#d4af37" stroke-width="1.4"/>
+  <text x="128" y="90" class="wp-sub">Projects &#160;&#8226;&#160; Research Papers &#160;&#8226;&#160; Experience &#160;&#8226;&#160; <tspan class="wp-url">keepitrelle.vercel.app</tspan></text>
+
+  <!-- Right Fast-Travel CTA Pill -->
+  <rect x="658" y="31" width="214" height="50" rx="25" fill="none" stroke="#38bdf8" stroke-width="1" opacity="0.5" class="wp-cta-glow"/>
+  <rect x="662" y="35" width="206" height="42" rx="21" fill="url(#ctaFill)" stroke="url(#ctaStroke)" stroke-width="1.6"/>
+  <polygon points="682,56 687,51 692,56 687,61" fill="#f5c542"/>
+  <text x="765" y="60" text-anchor="middle" class="wp-cta-txt">ENTER ARCHIVE</text>
+  <g transform="translate(842, 56)" fill="none" stroke="#38bdf8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="-5" y1="5" x2="5" y2="-5"/>
+    <polyline points="-1,-5 5,-5 5,1"/>
+  </g>
+</svg>

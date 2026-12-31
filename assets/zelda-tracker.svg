@@ -30,7 +30,7 @@
   <!-- Outer Slate Frame -->
   <rect x="2" y="2" width="896" height="288" rx="14" fill="url(#padBg)" stroke="#38bdf8" stroke-width="1.5"/>
   <text x="26" y="33" class="hud-title">&#10070; PURAH PAD TRACKER</text>
-  <text x="874" y="33" text-anchor="end" class="sync-txt">Updated: 2026-12-30 UTC</text>
+  <text x="874" y="33" text-anchor="end" class="sync-txt">Updated: 2026-12-31 UTC</text>
   <line x1="24" y1="44" x2="876" y2="44" stroke="#1e293b" stroke-width="1.2"/>
 
   <!-- CARD 1: VITALITY & RUPEES -->
